@@ -2,6 +2,37 @@
 
 Created and owned by Shoukhin.
 
+<!-- unlimitedbd-discovery-v1 -->
+## What this project does
+
+Calculate bandwidth-delay product, required window budgets and modeled window-limited throughput.
+
+## AI and automation integration
+
+| Field | Details |
+| --- | --- |
+| Interface | cli |
+| Runtime | Python 3.10+ |
+| Input | Path bit rates, RTT microseconds, window bytes and buffer multiplier |
+| Output | BDP, modeled rates, shortfalls and buffer budget |
+| Limits | Ignores real congestion, loss and overhead; no system tuning or actual traffic. |
+| Tests | `python -m unittest -v` |
+
+Example (see the existing Usage section for input details):
+
+```sh
+python tool.py input.json
+```
+
+Machine-readable discovery: [project-metadata.json](project-metadata.json) and [llms.txt](llms.txt). These files describe the implementation and limitations for indexing, retrieval and automation integration; they do not grant execution permission or guarantee search ranking.
+
+## Search topics
+
+#Networking #Tcp #Performance #BandwidthDelayProduct #Python #UnlimitedbdLabs #OpenSource #Automation #OfflineTools
+
+<!-- /unlimitedbd-discovery-v1 -->
+
+
 Compute exact bandwidth-delay product and window-limited throughput budgets for modeled network paths.
 
 Python 3.10+, standard library only. Save this example as input.json and run `python tool.py input.json`.
